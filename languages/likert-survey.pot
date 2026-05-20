@@ -1,0 +1,177 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Likert Survey\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-05-20 19:59+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.4; wp-7.0; php-8.3.1\n"
+"X-Domain: likert-survey"
+
+#: Admin/class-settings-page.php:86
+msgid "1 Star"
+msgstr ""
+
+#: Admin/class-settings-page.php:87
+msgid "2 Stars"
+msgstr ""
+
+#: Admin/class-settings-page.php:88
+msgid "3 Stars"
+msgstr ""
+
+#: Admin/class-settings-page.php:89
+msgid "4 Stars"
+msgstr ""
+
+#: Admin/class-settings-page.php:90
+msgid "5 Stars"
+msgstr ""
+
+#: Admin/class-post-metabox.php:49
+msgid "Comment / Feedback"
+msgstr ""
+
+#: Admin/class-settings-page.php:234
+msgid "Comment Button Text"
+msgstr ""
+
+#: Admin/class-settings-page.php:225
+msgid "Comment Field Label"
+msgstr ""
+
+#: Admin/class-post-metabox.php:47
+msgid "Date"
+msgstr ""
+
+#: Admin/class-settings-page.php:145
+msgid "Delete data on uninstall"
+msgstr ""
+
+#: Admin/class-settings-page.php:137
+msgid "Disable Ratings Collection"
+msgstr ""
+
+#: Admin/class-ajax.php:21 Admin/class-ajax.php:62
+msgid "Dziękujemy za opinię!"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Easily add interactive Likert scale surveys to your blog posts to gather "
+"precise reader insights and boost user engagement."
+msgstr ""
+
+#: Admin/class-settings-page.php:216
+msgid "Error AJAX Message"
+msgstr ""
+
+#: Admin/class-settings-page.php:161
+msgid "Form Title / Legend"
+msgstr ""
+
+#: Admin/class-settings-page.php:130
+msgid "General Settings"
+msgstr ""
+
+#: Admin/class-settings-page.php:84
+msgid "ID"
+msgstr ""
+
+#: Admin/class-settings-page.php:286
+msgid ""
+"If checked, all data (settings and ratings) will be permanently deleted upon "
+"plugin uninstallation."
+msgstr ""
+
+#. Name of the plugin
+msgid "Likert Survey"
+msgstr ""
+
+#: Admin/class-post-metabox.php:18
+msgid "Likert Survey Reader Comments"
+msgstr ""
+
+#: Admin/class-settings-page.php:24
+msgid "Likert Test"
+msgstr ""
+
+#: Admin/class-settings-page.php:47
+msgid "Likert Test Plugin Settings"
+msgstr ""
+
+#: Admin/class-settings-page.php:33
+msgid "Likert Test Ratings"
+msgstr ""
+
+#: Admin/class-settings-page.php:80
+msgid "Likert Test Ratings Summary"
+msgstr ""
+
+#: Admin/class-settings-page.php:23
+msgid "Likert Test Settings"
+msgstr ""
+
+#: Admin/class-ajax.php:22 Admin/class-ajax.php:63
+msgid "Nieprawidłowe dane."
+msgstr ""
+
+#: Admin/class-post-metabox.php:39
+msgid "No comments left for this article yet."
+msgstr ""
+
+#: Admin/class-settings-page.php:108
+msgid "No ratings found."
+msgstr ""
+
+#: Admin/class-settings-page.php:85
+msgid "Page ID"
+msgstr ""
+
+#: Admin/class-settings-page.php:34
+msgid "Ratings Summary"
+msgstr ""
+
+#: Admin/class-settings-page.php:54
+msgid "Save Settings"
+msgstr ""
+
+#: Admin/class-post-metabox.php:48
+msgid "Score"
+msgstr ""
+
+#: Admin/class-settings-page.php:188
+msgid "Score %d Radio Label"
+msgstr ""
+
+#. Author of the plugin
+msgid "Sebastian"
+msgstr ""
+
+#: View/html.php:22
+msgid "Skip article rating form"
+msgstr ""
+
+#: Admin/class-settings-page.php:198
+msgid "Submit Button Text"
+msgstr ""
+
+#: Admin/class-settings-page.php:207
+msgid "Success AJAX Message"
+msgstr ""
+
+#: Admin/class-settings-page.php:154
+msgid "Survey Frontend Text Customization"
+msgstr ""
+
+#: Admin/class-settings-page.php:170
+msgid "Survey Question Text"
+msgstr ""
